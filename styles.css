@@ -2213,8 +2213,12 @@ section {
     background-color: #fff;
 }
 
-#news {
+#consultation {
     background-color: #f8f9fa;
+}
+
+#news {
+    background-color: #fff;
 }
 
 #company {
@@ -2261,7 +2265,7 @@ section {
     display: flex;
     flex-direction: row;
     gap: 2rem;
-    margin: 4rem auto;
+    margin: 0 auto;
     max-width: 1200px;
     padding: 0 2rem;
 }
