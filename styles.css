@@ -1921,6 +1921,10 @@ h2 {
     line-height: 1.6;
 }
 
+.company-info .license-number {
+    white-space: nowrap;
+}
+
 /* 代表取締役のスタイル */
 .company-info .executive-info {
     display: flex;
