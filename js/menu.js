@@ -57,4 +57,12 @@ document.addEventListener('DOMContentLoaded', () => {
             closeLineModal();
         }
     });
-}); 
+});
+
+// フッターの著作権表記の年を現在の年に更新
+document.addEventListener('DOMContentLoaded', () => {
+    const yearElement = document.getElementById('copyright-year');
+    if (yearElement) {
+        yearElement.textContent = new Date().getFullYear();
+    }
+});
